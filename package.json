@@ -1,0 +1,13 @@
+{
+  "name": "not-roshan-afk-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minecraft Java offline-mode AFK bot with reconnect",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.31.0"
+  }
+}
